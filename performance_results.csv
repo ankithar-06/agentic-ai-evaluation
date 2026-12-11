@@ -1,6 +1,148 @@
-question_id,question,expected_answer,actual_answer,response_time_seconds,input_tokens_estimated,output_tokens_estimated,total_tokens_estimated,precision,recall,f1_score
-1,What is artificial intelligence?,Artificial intelligence enables machines to perform tasks that normally require human intelligence.,Demo response for: What is artificial intelligence?,0.0,4,7,11,0.2857,0.1667,0.2105
-2,What is machine learning?,Machine learning is a branch of AI that enables systems to learn patterns from data.,Demo response for: What is machine learning?,0.0,4,7,11,0.4286,0.2,0.2727
-3,What is Python?,Python is a high-level programming language known for its simple syntax.,Demo response for: What is Python?,0.0,3,6,9,0.5,0.25,0.3333
-4,What is NLP?,Natural language processing enables computers to understand and process human language.,Demo response for: What is NLP?,0.0,3,6,9,0.0,0.0,0.0
-5,What is deep learning?,Deep learning is a subset of machine learning that uses neural networks with multiple layers.,Demo response for: What is deep learning?,0.0,4,7,11,0.4286,0.2,0.2727
+question_id,category,question,expected_answer,actual_answer,model_used,status,error,response_time_seconds,input_tokens_estimated,output_tokens_estimated,total_tokens_estimated,input_tokens_actual,output_tokens_actual,total_tokens_actual,cost_usd,precision,recall,f1_score,accuracy_score,passed,quality_score,matched_concepts,total_concepts
+1,AI Fundamentals,What is artificial intelligence?,Artificial intelligence enables machines to perform tasks that normally require human intelligence.,"Artificial intelligence (AI) is the field of computer science that creates systems capable of performing tasks that normally require human intelligence, such as learning, reasoning, perception, language understanding, and decision‑making. These systems use algorithms, data, and models — often based on machine learning and deep learning — to process information, adapt to new inputs, and improve their performance over time.",nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,success,,5.2632,4,59,63,38,106,144,0.0,0.1525,0.75,0.2535,1.0,1,87.9,3,3
+2,Machine Learning,What is machine learning?,Machine learning is a branch of AI that enables systems to learn patterns from data.,"**Machine learning (ML)** is a subset of artificial intelligence (AI) that enables computers to learn from data and improve their performance on a specific task **without being explicitly programmed** for every rule.
+
+### Core Concept
+Instead of writing code with specific instructions (e.g., `if email contains ""free money"" then spam`), you feed algorithms large amounts of **data** (examples). The algorithm identifies **patterns** in that data and builds a **model** to make predictions or decisions on new, unseen data.
+
+---
+
+### The Three Main Types
+
+| Type | Description | Analogy | Common Use Cases |
+| :--- | :--- | :--- | :--- |
+| **Supervised Learning** | Learns from **labeled data** (input + correct answer). | A student learning with an answer key. | Spam detection, price prediction, image classification. |
+| **Unsupervised Learning** | Finds hidden patterns in **unlabeled data** (no correct answers provided). | Sorting a pile of coins by size/color without knowing the denominations. | Customer segmentation, anomaly detection, recommendation engines. |
+| **Reinforcement Learning** | Learns by **trial and error** to maximize a reward signal. | Training a dog with treats for good behavior. | Robotics, game AI (Chess/Go), self-driving cars. |
+
+---
+
+### Key Workflow
+1.  **Data Collection & Preparation:** Gather, clean, and format data.
+2.  **Training:** Feed ""training data"" to the algorithm to build the model.
+3.  **Evaluation:** Test the model on ""test data"" (never seen before) to measure accuracy.
+4.  **Deployment/Inference:** Use the model to make predictions on real-world data.
+
+---
+
+### Traditional Programming vs. Machine Learning
+
+| | Traditional Programming | Machine Learning |
+| :--- | :--- | :--- |
+| **Input** | Rules + Data | Data + Answers (Labels) |
+| **Process** | Computer follows rules | Computer *learns* rules |
+| **Output** | Answers | Rules (Model) |
+
+---
+
+### Why It Matters Now
+*   **Big Data:** Vast amounts of digital data are now available for training.
+*   **Compute Power:** GPUs and cloud computing make training complex models feasible.
+*   **Better Algorithms:** Advances in Deep Learning (neural networks) have solved previously impossible problems (vision, language, speech).",nvidia/nemotron-3-ultra-550b-a55b:free,success,,8.708,4,287,291,38,537,575,0.0,0.0453,0.8667,0.0861,1.0,1,84.02,4,4
+3,Programming,What is Python?,Python is a high-level programming language known for its simple syntax.,"Python is a high-level, general-purpose programming language created by Guido van Rossum and first released in 1991.
+
+It's known for its simple, readable syntax — designed to be easy to learn and write:
+
+```python
+print(""Hello, world!"")
+```
+
+Key features:
+- **Interpreted and dynamically typed** — you don't need to declare variable types or compile code manually
+- **Readable** — uses indentation to define code blocks, similar to plain English
+- **Versatile** — has a huge standard library and ecosystem
+
+It's widely used for web development (Django, Flask), data science and AI (NumPy, Pandas, TensorFlow), automation/scripting, scientific computing, and education.",meta/muse-ember-1.1:free,success,,5.6716,3,98,101,32,810,842,0.0,0.1224,1.0,0.2182,1.0,1,90.51,3,3
+4,Natural Language Processing,What is NLP?,Natural language processing enables computers to understand and process human language.,"**NLP** stands for **Natural Language Processing**. It is a branch of artificial intelligence (AI) that enables computers to understand, interpret, generate, and manipulate human language.
+
+Essentially, NLP bridges the gap between human communication (which is nuanced, ambiguous, and unstructured) and computer data (which is structured and mathematical).
+
+### How it Works
+NLP combines **computational linguistics** (rule-based modeling of language) with **machine learning** and **deep learning** (statistical models that learn patterns from massive amounts of data).
+
+The process typically involves several steps:
+1.  **Tokenization:** Breaking text into smaller units, like words or phrases.
+2.  **Stop Word Removal:** Filtering out common words (e.g., ""the,"" ""is,"" ""at"") that don't add significant meaning.
+3.  **Stemming/Lemmatization:** Reducing words to their root form (e.g., ""running"" becomes ""run"").
+4.  **Sentiment Analysis:** Determining the emotional tone of the text (positive, negative, or neutral).
+5.  **Named Entity Recognition (NER):** Identifying proper nouns like people, places, or organizations.
+
+### Common Examples of NLP
+You likely interact with NLP every day through:
+*   **Virtual Assistants:** Siri, Alexa, and Google Assistant.
+*   **Large Language Models (LLMs):** ChatGPT, Claude, and Gemini.
+*   **Machine Translation:** Google Translate.
+*   **Spam Filters:** Gmail identifying ""junk"" mail based on keywords.
+*   **Autocorrect/Predictive Text:** Your phone suggesting the next word you'll type.
+
+### Summary
+While traditional programming requires strict logic and specific commands, **NLP allows machines to process ""natural"" language**, making technology more intuitive and accessible to humans.",google/gemma-4-31b-it:free,success,,14.0787,3,229,232,21,381,402,0.0,0.048,1.0,0.0917,1.0,1,87.16,4,4
+5,Deep Learning,What is deep learning?,Deep learning is a subset of machine learning that uses neural networks with multiple layers.,"**Deep learning** is a subset of **machine learning** (which is itself a subset of artificial intelligence) that uses **artificial neural networks** with multiple layers to model complex patterns in data.
+
+---
+
+### Core Concepts
+1.  **Neural Networks:** Algorithms inspired by the structure of the human brain, composed of interconnected nodes (""neurons"") organized in layers.
+2.  **""Deep"" = Many Layers:** Unlike traditional (""shallow"") neural networks with only 1–2 hidden layers, deep networks have **dozens or hundreds of layers**.
+3.  **Hierarchical Feature Learning (Representation Learning):**
+    *   **Early layers** learn simple features (edges, textures, frequencies).
+    *   **Middle layers** combine these into parts (eyes, wheels, phonemes).
+    *   **Deep layers** recognize complex concepts (faces, cars, words).
+    *   *Key difference from traditional ML:* **Features are learned automatically from raw data**, eliminating the need for manual feature engineering.
+
+---
+
+### Common Architectures
+| Architecture | Primary Use Case | Key Mechanism |
+| :--- | :--- | :--- |
+| **CNNs** (Convolutional Neural Networks) | Images, Video | Convolutional filters scan for spatial patterns. |
+| **RNNs / LSTMs / GRUs** | Sequential Data (Text, Time Series) | Loops/memory gates retain context over time. |
+| **Transformers** | NLP, Multimodal, Vision | **Self-Attention** weighs relationships between all input elements simultaneously (basis for LLMs like GPT, BERT). |
+| **Autoencoders / VAEs** | Compression, Anomaly Detection, Generation | Encode input to latent space, decode to reconstruct. |
+| **GANs / Diffusion Models** | Generative AI (Images, Audio) | Adversarial training or iterative denoising to create new data. |
+
+---
+
+### Typical Workflow
+1.  **Data Preparation:** Large labeled datasets (or unlabeled for self-supervised learning).
+2.  **Forward Pass:** Input data flows through layers; each applies weights, biases, and non-linear activation functions (e.g., ReLU).
+3.  **Loss Calculation:** Compare prediction vs. ground truth (e.g., Cross-Entropy, MSE).
+4.  **Backpropagation:** Calculate gradients of the loss w.r.t. all weights (Chain Rule).
+5.  **Optimization:** Update weights via Gradient Descent (Adam, SGD) to minimize loss.
+6.  **Iteration:** Repeat over epochs until convergence.
+
+---
+
+### Why It Dominates Now (The ""Perfect Storm"")
+1.  **Big Data:** Massive labeled datasets (ImageNet, Common Crawl, YouTube).
+2.  **Compute:** GPUs/TPUs enable massive parallel matrix multiplication.
+3.  **Algorithmic Tricks:** ReLU, Dropout, Batch Norm, Residual Connections, Attention, Mixed Precision training.
+
+---
+
+### Strengths vs. Limitations
+| Strengths | Limitations |
+| :--- | :--- |
+| **State-of-the-art accuracy** on unstructured data (vision, audio, text). | **Data hungry:** Requires massive labeled datasets (though self-supervision helps). |
+| **End-to-end learning:** Raw pixels $\to$ output; no manual features. | **Compute intensive:** Expensive to train (energy, hardware, time). |
+| **Transfer Learning:** Pre-trained models fine-tune on small data. | **Black Box:** Low interpretability; hard to debug *why* it failed. |
+| **Generalization:** Scales well with model/data size (Scaling Laws). | **Brittleness:** Vulnerable to adversarial attacks & distribution shift. |
+
+---
+
+### In One Sentence
+> **Deep learning is high-capacity pattern recognition via gradient-based optimization of deep, layered neural networks, enabling machines to automatically learn hierarchical representations directly from raw data.**",nvidia/nemotron-3-ultra-550b-a55b:free,success,,22.8039,4,439,443,38,931,969,0.0,0.0342,1.0,0.0661,1.0,1,86.54,3,3
+6,Agentic AI,What is an AI agent?,An AI agent is an autonomous system that perceives its environment and takes actions to achieve goals.,"An AI agent is a system that perceives its environment, makes decisions, and takes actions to achieve specific goals—often with a degree of autonomy.
+
+Unlike a standard AI model that simply answers questions or generates content, an agent can plan multi-step tasks, use tools (such as web search, code execution, or APIs), remember context, and adjust its behavior based on feedback.
+
+Key components typically include:
+
+* **Perception:** gathering input from users, sensors, or software
+* **Reasoning:** deciding what to do next (often using an LLM or rules)
+* **Action:** executing tasks via tools, APIs, or physical actuators
+* **Memory:** storing past interactions or current state
+
+Examples range from a thermostat adjusting temperature to an autonomous coding assistant that writes, tests, and debugs software, or a customer-service agent that can process a refund.
+
+Agents may be reactive (responding to immediate inputs) or deliberative (planning ahead), and they can work alone or in multi-agent systems.",nvidia/nemotron-3.5-super-vl:free,success,,5.6304,5,153,158,39,722,761,0.0,0.1111,1.0,0.2,1.0,1,90.0,4,4

@@ -1,11 +1,95 @@
-question_id,agent,question,answer,response_time_seconds,input_tokens_estimated,output_tokens_estimated,precision,recall,f1_score,total_tokens_estimated
-1,Agent A,What is artificial intelligence?,Demo response for: What is artificial intelligence?,2.5e-05,4,7,0.2857,0.1667,0.2105,11
-1,Agent B,What is artificial intelligence?,Artificial intelligence and machine learning help computers perform tasks using data.,2e-06,4,11,0.3636,0.3333,0.3478,15
-2,Agent A,What is machine learning?,Demo response for: What is machine learning?,6e-06,4,7,0.4286,0.2,0.2727,11
-2,Agent B,What is machine learning?,Artificial intelligence and machine learning help computers perform tasks using data.,1e-06,4,11,0.2727,0.2,0.2308,15
-3,Agent A,What is Python?,Demo response for: What is Python?,4e-06,3,6,0.5,0.25,0.3333,9
-3,Agent B,What is Python?,Artificial intelligence and machine learning help computers perform tasks using data.,1e-06,3,11,0.0,0.0,0.0,14
-4,Agent A,What is NLP?,Demo response for: What is NLP?,5e-06,3,6,0.0,0.0,0.0,9
-4,Agent B,What is NLP?,Artificial intelligence and machine learning help computers perform tasks using data.,0.0,3,11,0.1818,0.1818,0.1818,14
-5,Agent A,What is deep learning?,Demo response for: What is deep learning?,3e-06,4,7,0.4286,0.2,0.2727,11
-5,Agent B,What is deep learning?,Artificial intelligence and machine learning help computers perform tasks using data.,0.0,4,11,0.1818,0.1333,0.1538,15
+question_id,category,agent,model_used,status,error,question,expected_answer,answer,response_time_seconds,input_tokens_estimated,output_tokens_estimated,total_tokens_estimated,input_tokens_actual,output_tokens_actual,total_tokens_actual,cost_usd,precision,recall,f1_score,accuracy_score,passed,quality_score,matched_concepts,total_concepts
+1,AI Fundamentals,Concise Agent,meta/muse-ember-1.1:free,success,,What is artificial intelligence?,Artificial intelligence enables machines to perform tasks that normally require human intelligence.,"Artificial intelligence is a subfield of computer science that develops systems using machine learning and inference to learn patterns from data and perform tasks requiring reasoning, perception, and natural language understanding.",7.5096,4,31,35,45,726,771,0.0,0.1935,0.5,0.2791,0.6667,1,67.5,2,3
+1,AI Fundamentals,Detailed Agent,nvidia/nemotron-3.5-lightning:free,success,,What is artificial intelligence?,Artificial intelligence enables machines to perform tasks that normally require human intelligence.,"**Definition**  
+Artificial Intelligence (AI) is a branch of computer science focused on building systems capable of performing tasks that normally require human intelligence. These tasks include learning from data, reasoning, problem-solving, understanding language, recognizing patterns, and making decisions.
+
+**How It Works**  
+AI doesn't ""think"" like a person. Instead, it uses algorithms and large datasets to detect patterns and make predictions or decisions. The dominant approach today is **machine learning (ML)**, where systems improve through experience (data) without being explicitly programmed for every scenario. A subset called **deep learning** uses multi-layered neural networks to handle complex inputs like images, speech, or text, enabling breakthroughs in translation, image recognition, and more.
+
+**Real-World Example**  
+Streaming platforms like **Netflix** use AI to analyze your viewing history, ratings, and behavior, then predict and recommend movies or shows you're likely to enjoy. The system continuously learns from millions of users to refine those suggestions over time.",7.717,4,155,159,47,832,879,0.0,0.0581,0.75,0.1078,1.0,1,82.23,3,3
+1,AI Fundamentals,Structured Analyst,nvidia/nemotron-3.5-lightning:free,success,,What is artificial intelligence?,Artificial intelligence enables machines to perform tasks that normally require human intelligence.,"- Definition: AI involves machines simulating human-like intelligence to perform tasks such as learning, reasoning, and decision-making.  
+- Key Mechanism: It operates through algorithms and data-driven models, particularly machine learning and neural networks, that identify patterns and improve performance over time.  
+- Practical Application: AI is applied in systems like virtual assistants, recommendation engines, fraud detection, and autonomous vehicles to automate complex processes efficiently.",9.1863,4,64,68,45,946,991,0.0,0.1094,0.5833,0.1842,1.0,1,83.02,3,3
+2,Machine Learning,Concise Agent,recursive/flint-v1.1:free,success,,What is machine learning?,Machine learning is a branch of AI that enables systems to learn patterns from data.,"Machine learning is a branch of artificial intelligence in which systems learn patterns from data to make predictions or decisions without being explicitly programmed. It is typically divided into supervised, unsupervised, and reinforcement learning.",10.4811,4,34,38,36,272,308,0.0,0.3529,0.8,0.4898,1.0,1,95.0,4,4
+2,Machine Learning,Detailed Agent,nvidia/nemotron-3.5-lightning:free,success,,What is machine learning?,Machine learning is a branch of AI that enables systems to learn patterns from data.,"**Definition**  
+Machine learning (ML) is a branch of artificial intelligence that enables computer systems to improve their performance on a task by learning from data, rather than being explicitly programmed with rules. It focuses on building algorithms that detect patterns, make predictions, or decisions, and get better over time as they are exposed to more information.
+
+**How It Works**  
+1. **Data Collection** – Relevant, labeled, or unlabeled data is gathered.  
+2. **Training** – An ML algorithm analyzes the data to identify patterns, correlations, or structures.  
+3. **Model Building** – The algorithm creates a mathematical model (the ""trained model"") that captures those patterns.  
+4. **Prediction/Inference** – The model is applied to new, unseen data to make predictions, classifications, or recommendations.  
+5. **Feedback & Refinement** – Performance is measured; errors trigger retraining or adjustments to improve accuracy.
+
+Common types include **supervised learning** (learning from labeled examples), **unsupervised learning** (finding hidden structures in unlabeled data), and **reinforcement learning** (learning via trial and error with rewards).
+
+**Real-World Example**  
+A **spam email filter** that learns from thousands of previously labeled emails (marked ""spam"" or ""not spam"") to automatically detect patterns like suspicious senders, specific keywords, or unusual formatting, and then flags or blocks future incoming messages that match those patterns.",7.2605,4,201,205,47,815,862,0.0,0.0647,0.8667,0.1204,1.0,1,85.03,4,4
+2,Machine Learning,Structured Analyst,nvidia/nemotron-3.5-lightning:free,success,,What is machine learning?,Machine learning is a branch of AI that enables systems to learn patterns from data.,"- **Definition**: Machine learning is a subset of artificial intelligence that enables systems to improve task performance through data exposure, without being explicitly programmed for every rule.  
+- **Key Mechanism**: Algorithms identify patterns in data, optimize model parameters via statistical learning, and generalize from training examples to unseen data.  
+- **Practical Application**: Powers predictive analytics, recommendation systems, image/voice recognition, and autonomous decision-making across industries like finance, healthcare, and robotics.",5.3873,4,68,72,45,614,659,0.0,0.1765,0.8,0.2892,1.0,1,89.93,4,4
+3,Programming,Concise Agent,recursive/flint-v1.1:free,success,,What is Python?,Python is a high-level programming language known for its simple syntax.,"Python is an interpreted, high-level, general-purpose programming language known for its readability, dynamic typing, and extensive standard library. It is commonly used for web development, data analysis, automation, and scientific computing.",11.5395,3,33,36,35,265,300,0.0,0.2727,0.75,0.4,0.6667,1,73.75,2,3
+3,Programming,Detailed Agent,meta/muse-ember-1.1:free,success,,What is Python?,Python is a high-level programming language known for its simple syntax.,"### Definition
+Python is a high-level, general-purpose programming language created by Guido van Rossum and released in 1991. It is known for its simple, readable syntax that resembles plain English, making it popular with beginners and professionals alike.
+
+### How It Works
+Unlike languages like C++ that must be compiled first, Python is **interpreted**. When you run a Python file, an interpreter (most commonly CPython) reads your code, translates it into bytecode, and executes it line-by-line.
+
+Three key features make it work the way it does:
+1.  **Dynamic Typing:** You don't have to declare a variable's type in advance. Python figures it out automatically.
+2.  **Indentation-Based Syntax:** Instead of using braces `{ }` to group code, Python uses indentation. This forces clean, readable code.
+3.  **Large Standard Library:** Python comes with built-in tools for web development, data analysis, file handling, and more, so you don't have to build everything from scratch.
+
+### Real-World Example
+Instagram uses Python (with the Django web framework) for much of its backend. When you log in, like a photo, or scroll your feed, Python code on Instagram's servers handles the request, processes the data, and sends the result back to your app.",7.8272,3,203,206,42,1338,1380,0.0,0.0591,1.0,0.1116,1.0,1,87.66,3,3
+3,Programming,Structured Analyst,meta/muse-ember-1.1:free,success,,What is Python?,Python is a high-level programming language known for its simple syntax.,"- Definition: A high-level, interpreted, general-purpose programming language known for readable syntax and simplicity.
+- Key Mechanism: Compiles to bytecode executed by the Python Virtual Machine, with dynamic typing and automatic garbage collection.
+- Practical Application: Used for web development, data science, machine learning, automation, and scripting.",4.3195,3,46,49,40,643,683,0.0,0.1957,0.75,0.3103,1.0,1,90.49,3,3
+4,Natural Language Processing,Concise Agent,meta/muse-ember-1.1:free,success,,What is NLP?,Natural language processing enables computers to understand and process human language.,"Natural Language Processing (NLP) is a subfield of artificial intelligence focused on enabling computers to process, understand, and generate human language.",5.9649,3,21,24,44,687,731,0.0,0.4762,0.9091,0.625,1.0,1,97.73,4,4
+4,Natural Language Processing,Detailed Agent,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,success,,What is NLP?,Natural language processing enables computers to understand and process human language.,"**Definition**  
+Natural Language Processing (NLP) is a field of artificial intelligence that enables computers to understand, interpret, and generate human language—both written and spoken—by applying computational linguistics, machine learning, and statistical models.
+
+**How it works**  
+1. **Tokenization & preprocessing** – The raw text is split into words, phrases, or sub‑word units (tokens) and normalized (lower‑casing, removing punctuation, handling misspellings).  
+2. **Feature extraction** – Tokens are converted into numerical representations (e.g., bag‑of‑words, TF‑IDF vectors, or dense embeddings like Word2Vec, BERT). These vectors capture semantic and syntactic information.  
+3. **Modeling** – Machine‑learning or deep‑learning models (e.g., logistic regression, recurrent neural networks, transformers) learn patterns from labeled data to perform tasks such as classification, sequence labeling, or generation.  
+4. **Post‑processing** – The model’s output is transformed back into natural language or actionable results (e.g., a translated sentence, a sentiment score, a named‑entity list).
+
+**Real‑world example**  
+A customer‑service chatbot uses NLP to read a user’s typed query (“My order hasn’t arrived yet”), extracts the intent (order‑status request) and relevant entities (order number), looks up the order in a database, and replies with a concise status update—all without human intervention.",4.7517,3,201,204,47,351,398,0.0,0.0498,0.9091,0.0943,1.0,1,85.19,4,4
+4,Natural Language Processing,Structured Analyst,nvidia/nemotron-3.5-lightning:free,success,,What is NLP?,Natural language processing enables computers to understand and process human language.,"- **Definition**: NLP is a branch of AI that enables machines to understand, interpret, and generate human language in text or speech form.  
+- **Key Mechanism**: It combines computational linguistics with machine learning models—especially deep neural networks and transformers—to parse syntax, semantics, and intent into structured data.  
+- **Practical Application**: Powers tools like chatbots, sentiment analysis, machine translation, and voice assistants for automated communication and information extraction.",4.3589,3,66,69,45,480,525,0.0,0.0909,0.5455,0.1558,0.75,1,66.14,3,4
+5,Deep Learning,Concise Agent,nvidia/nemotron-3.5-lightning:free,success,,What is deep learning?,Deep learning is a subset of machine learning that uses neural networks with multiple layers.,"Deep learning is a subfield of machine learning that employs multi-layered neural networks to automatically learn hierarchical data representations, enabling end-to-end modeling of complex patterns in unstructured data such as images, text, and audio.",7.9421,4,37,41,49,562,611,0.0,0.2703,0.6667,0.3846,1.0,1,91.67,3,3
+5,Deep Learning,Detailed Agent,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,success,,What is deep learning?,Deep learning is a subset of machine learning that uses neural networks with multiple layers.,"**Definition**  
+Deep learning is a subfield of machine learning that uses artificial neural networks with many (deep) layers to automatically learn hierarchical representations of data. Each layer transforms its input into a more abstract feature set, enabling the model to perform complex tasks such as image recognition, speech transcription, or language translation without hand‑crafted engineering.
+
+**How it works**  
+1. **Network architecture** – A deep learning model consists of an input layer, multiple hidden layers (often dozens to hundreds), and an output layer. Common layer types include fully‑connected (dense) layers, convolutional layers, recurrent layers, or attention mechanisms.  
+2. **Forward pass** – Input data (e.g., an image pixel grid) is fed through the network. Each layer applies a mathematical operation (weighted sum + non‑linear activation) to produce a new representation.  
+3. **Loss computation** – The model’s prediction is compared to the true target using a loss function (e.g., cross‑entropy for classification).  
+4. **Backpropagation** – Gradients of the loss with respect to every weight are computed by applying the chain rule backward through the network.  
+5. **Optimization** – An optimizer (e.g., stochastic gradient descent, Adam) updates the weights to reduce the loss. This cycle repeats over many training examples (epochs) until performance stabilizes.  
+6. **Feature hierarchy** – Early layers capture low‑level patterns (edges, tones), while deeper layers combine them into high‑level concepts (objects, phonemes, syntax). This automatic hierarchy is what gives deep learning its power.
+
+**Real‑world example**  
+*Image classification with a convolutional neural network*: A CNN takes a photograph, learns edge detectors in the first convolutional layer, then detects textures and parts (eyes, wheels) in deeper layers, and finally outputs the label “cat” or “dog” with >95 % accuracy on standard benchmarks. This system powers photo‑organizing apps, autonomous‑vehicle perception, and medical‑image diagnostics.",5.8237,4,295,299,47,467,514,0.0,0.0475,0.9333,0.0903,1.0,1,85.62,3,3
+5,Deep Learning,Structured Analyst,recursive/flint-v1.1:free,success,,What is deep learning?,Deep learning is a subset of machine learning that uses neural networks with multiple layers.,"- Definition: Deep learning is a subset of machine learning that uses multi-layer neural networks to learn complex patterns from large amounts of data.
+- Key Mechanism: It automatically learns hierarchical features and representations through layered computations, optimized via backpropagation and gradient descent.
+- Practical Application: It powers tasks such as image recognition, natural language processing, speech synthesis, and recommendation systems.",8.1504,4,59,63,32,164,196,0.0,0.2034,0.8,0.3243,1.0,1,91.44,3,3
+6,Agentic AI,Concise Agent,nvidia/nemotron-3.5-super-vl:free,success,,What is an AI agent?,An AI agent is an autonomous system that perceives its environment and takes actions to achieve goals.,"An AI agent is an autonomous software system that perceives its environment, reasons about objectives using an AI model, and takes actions—often via tools or APIs—to achieve specified goals. It can maintain memory and adapt its behavior based on feedback or changing conditions.",3.3355,5,45,50,50,356,406,0.0,0.3778,1.0,0.5484,1.0,1,100.0,4,4
+6,Agentic AI,Detailed Agent,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,success,,What is an AI agent?,An AI agent is an autonomous system that perceives its environment and takes actions to achieve goals.,"**Definition**  
+An AI agent is a software system that perceives its environment through sensors (or data inputs), processes that information with built‑in reasoning or learning algorithms, and then takes actions to achieve goals or complete tasks.
+
+**How it works**  
+1. **Perception** – The agent gathers data (e.g., images, text, sensor readings) from its surroundings.  
+2. **Processing** – It runs algorithms such as rule‑based logic, machine‑learning models, or planning techniques to interpret the data and decide what to do.  
+3. **Decision & Action** – Based on its internal state and goals, the agent selects an action (e.g., a command, a response, a physical movement) and executes it, often updating its state afterward.  
+4. **Feedback Loop** – The outcome of the action feeds back into perception, allowing the agent to adapt and improve future decisions.
+
+**Real‑world example**  
+A self‑driving car’s navigation system is an AI agent: it uses cameras and lidar (perception) to detect obstacles, a deep‑learning model to predict vehicle trajectories (processing), and then sends steering, acceleration, and braking commands to the car’s actuators (action) to safely reach its destination.",7.1154,5,184,189,48,305,353,0.0,0.087,0.9412,0.1592,0.75,1,72.69,3,4
+6,Agentic AI,Structured Analyst,recursive/flint-v1.1:free,success,,What is an AI agent?,An AI agent is an autonomous system that perceives its environment and takes actions to achieve goals.,"- Definition: An AI agent is a software system that uses artificial intelligence to perceive its environment, make decisions, and take actions to achieve specific goals.
+- Key Mechanism: It typically combines a language model with tools, planning, memory, and an action loop (e.g., observe → reason → act), often with feedback from its environment.
+- Practical Application: AI agents automate tasks such as coding, research, data analysis, customer support, and workflow orchestration with minimal or no human intervention.",8.5705,5,75,80,33,226,259,0.0,0.1867,0.8235,0.3043,0.75,1,75.79,3,4

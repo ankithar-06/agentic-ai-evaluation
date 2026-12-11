@@ -1,0 +1,5 @@
+timestamp_utc,run_type,agent,model_used,questions_evaluated,success_rate,avg_response_time_s,avg_accuracy,pass_rate,avg_f1,avg_quality_score,total_tokens_actual,total_cost_usd
+2026-12-11 12:23:22,single_agent,Default Agent,nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free,6,1.0,10.3593,1.0,1.0,0.1526,87.69,3693,0.0
+2026-12-11 12:25:45,multi_agent_comparison,Structured Analyst,"nvidia/nemotron-3.5-lightning:free, meta/muse-ember-1.1:free",6,1.0,6.6621,0.9167,1.0,0.2614,82.8,3313,0.0
+2026-12-11 12:25:45,multi_agent_comparison,Detailed Agent,"nvidia/nemotron-3.5-lightning:free, meta/muse-ember-1.1:free",6,1.0,6.7492,0.9583,1.0,0.1139,83.07,4386,0.0
+2026-12-11 12:25:45,multi_agent_comparison,Concise Agent,"meta/muse-ember-1.1:free, recursive/flint-v1.1:free",6,1.0,7.7954,0.8889,1.0,0.4545,87.61,3127,0.0
